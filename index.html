@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Win Probability Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Win Probability Calculator</h1>
+        <div class="input-group">
+            <label for="userRating">Your Rating:</label>
+            <input type="number" id="userRating" value="1500">
+        </div>
+        <div class="input-group">
+            <label for="opponentRating">Opponent's Rating:</label>
+            <input type="number" id="opponentRating" value="1500">
+        </div>
+        <div class="input-group">
+            <label for="whoStarts">Who Starts:</label>
+            <select id="whoStarts">
+                <option value="player">Player</option>
+                <option value="opponent">Opponent</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <label for="previousGameResult">Previous Game Result:</label>
+            <select id="previousGameResult">
+                <option value="win">Win</option>
+                <option value="loss">Loss</option>
+                <option value="tie">Tie</option>
+            </select>
+        </div>
+        <button id="calculateBtn">Calculate Win Probability</button>
+        <div class="result-container">
+            <p>Your estimated win probability is: <span id="winProbability">--</span>%</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
